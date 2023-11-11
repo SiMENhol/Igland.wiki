@@ -3,8 +3,10 @@
 * Database		ServiceDokument
 * Controller		ServiceDokumentController
 * DataAccess/DataContext	ServiceDokument
-* Entities		ServiceDokument
- **public class ServiceDokumentEntity
+* Entities		ServiceDokument 
+> 
+***
+public class ServiceDokumentEntity
 * Models			ServiceDokumentViewModel
 	ServiceDocOversikt = new List<ServiceDokumentViewModel>();
 * Repositories
