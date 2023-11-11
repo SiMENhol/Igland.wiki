@@ -4,6 +4,7 @@
 * Controller		ServiceDokumentController
 * DataAccess/DataContext	ServiceDokument
 * Entities		ServiceDokument 
+
 public class ServiceDokumentEntity
 
 * Models			ServiceDokumentViewModel
@@ -13,7 +14,7 @@ public class ServiceDokumentEntity
 	EFServiceDokument
 	IServiceDokumentRepository
 
-*View			ServiceDokument
+* View			ServiceDokument
 
 	Index, Ny, Rediger
 
