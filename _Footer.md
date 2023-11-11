@@ -1,14 +1,14 @@
 # ServiceDokument heter følgende;
 
-### Database		ServiceDokument
-### Controller		ServiceDokumentController
-### DataAccess/DataContext	ServiceDokument
-### Entities		ServiceDokument
+* Database		ServiceDokument
+* Controller		ServiceDokumentController
+* DataAccess/DataContext	ServiceDokument
+* Entities		ServiceDokument
 	public class ServiceDokumentEntity
-### Models			ServiceDokumentViewModel
+* Models			ServiceDokumentViewModel
 	ServiceDocOversikt = new List<ServiceDokumentViewModel>();
-### Repositories
+* Repositories
 	EFServiceDokument
 	IServiceDokumentRepository
-### View			ServiceDokument
+*View			ServiceDokument
 	Index, Ny, Rediger
