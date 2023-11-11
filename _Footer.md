@@ -8,10 +8,13 @@
 public class ServiceDokumentEntity
 
 * Models			ServiceDokumentViewModel
+
 	ServiceDocOversikt = new List<ServiceDokumentViewModel>();
 
 * Repositories
+
 	EFServiceDokument
+
 	IServiceDokumentRepository
 
 * View			ServiceDokument
