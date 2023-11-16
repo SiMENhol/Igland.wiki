@@ -21,3 +21,11 @@ public class ServiceDokumentEntity
 
 	Index, Ny, Rediger
 
+# Sjekkliste heter følgende;
+Database Sjekkliste / Sjekklisteitem
+Controller SjekklisteController
+DataAccess/DataContex ---
+Entities ---
+Models SjekklisteViewModel/SjekklisteJobGroupModel
+Repositories		EFSjekkliste
+			ISjekkliste
