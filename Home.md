@@ -1,10 +1,8 @@
 Welcome to the Igland wiki!
 
 **Eksempel bruker**
-
-Igland@mail.com
-
-Passord123!
+* Igland@mail.com
+* Passord123!
 
 ## Unit testing scenarier type tester f. eks. UI test (test kode/skripter og resultater) 
 
