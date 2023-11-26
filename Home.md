@@ -77,145 +77,33 @@ DeleteWithAdministratorRoleReturnsRedirectToActionResult()
 DeleteWithoutAdministratorRoleReturnsUnauthorized() 
 
 * Tester at når en bruker uten rollen "Administrator" prøver å slette en ArbDok post, mottar de en 'UnauthorizedResult' som tilsier at de mangler nødvendig tillatelse. 
-
-
 ## Hvordan applikasjonen brukes (bruksanvisning) 
-
 * For at klientens ansatte i ulike roller forstår hvordan de kan bruke applikasjonen 
-
-
-
-Innlogging 
- 
-
+* Innlogging 
 Det første som møter deg i applikasjonen er innloggings-siden, hvor man enkelt kan logge inn med epost og passord. 
-
-Hjemskjerm 
-
- 
-
-Det første man møter på når man har logget inn er en hjemskjerm med oversikt over aktive ordre 
-
- 
-
- 
-
-Meny 
-
- 
-
-Med denne simple menyen øverst på hjemskjermen har man enkel tilgang til alle de forskjellige dokumentene. 
-
- 
-
- 
-
-Ordre 
-
- 
-
-For å legge til ordre klikker man på “Legg in ordre” knappen på hjemmesiden. 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Deretter vil man bli videreført til en ordreoversikt, her finner man “Ny ordre” knappen oppe til venstre. 
-
- 
-
- 
-
-Her fyller man ut OrdreNummer, KundeID, SerieNummer, VareNavn og status før man sender den inn.  
-
-Kunder 
-
- 
-
-Dersom kunden ikke er på listen, så kan man legge til ny kunde øverst til venstre. 
-
- 
-
-Man vil så få muligheten til å opprette en ny kunde til kundelisten. 
-
- 
-
- 
-
- 
-
- 
-
-Arbeidsdokument 
-
- 
-
-Når ordren har blitt opprettet, så blir det automatisk generert et nytt arbeidsdokument, serviceskjema og sjekkliste tilknyttet ordrenummeret. 
-
- 
-
-Sjekklister 
-
- 
-
-Sjekklisten kan senere fylles ut av mekanikerne ved å finne riktig ordrenummer å klikke på den ordren. 
-
- 
-
-Sjekklisten fylles ut av mekanikerne slik 
-
-Mekanikerne fyller in med navn, antall timer brukt, datoen det ble gjort samt en kommentar angående ordren før de sender inn. De kan også krysse av på punktene om hva som skal endres. Etter det er blitt fylt ut, oppdateres sjekklister oversikten seg med den nye informasjonen. 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Serviceskjema 
-
- 
-
-Etter servicen er gjort fylles dette skjemaet ut.  
-
-  
-
-Administrator 
-
- 
-
-Dersom man er logget inn som Admin kan man nå administrator-siden. 
-
- 
-
-Her har man muligheten til å se oversikten over brukere og å registrere nye brukere. 
-
- 
-
-  
-
-Oversikt over brukerne. Her kan man slette brukere, eller gjøre brukere til administrator.  
-
- 
-
- 
-
-Registrering av ny bruker. Her fyller man ut epost og passord før man skaper den nye brukeren. 
-
- 
-
-Utlogging 
-
- 
-
-Når man er ferdig, kan man logge ut. 
+## Hjemskjerm 
+* Det første man møter på når man har logget inn er en hjemskjerm med oversikt over aktive ordre 
+## Meny 
+* Med denne simple menyen øverst på hjemskjermen har man enkel tilgang til alle de forskjellige dokumentene. 
+## Ordre 
+* For å legge til ordre klikker man på “Legg in ordre” knappen på hjemmesiden. 
+* Deretter vil man bli videreført til en ordreoversikt, her finner man “Ny ordre” knappen oppe til venstre. 
+* Her fyller man ut OrdreNummer, KundeID, SerieNummer, VareNavn og status før man sender den inn.  
+## Kunder 
+* Dersom kunden ikke er på listen, så kan man legge til ny kunde øverst til venstre. 
+* Man vil så få muligheten til å opprette en ny kunde til kundelisten. 
+## Arbeidsdokument 
+* Når ordren har blitt opprettet, så blir det automatisk generert et nytt arbeidsdokument, serviceskjema og sjekkliste tilknyttet ordrenummeret. 
+## Sjekklister 
+* Sjekklisten kan senere fylles ut av mekanikerne ved å finne riktig ordrenummer å klikke på den ordren. 
+* Sjekklisten fylles ut av mekanikerne slik 
+* Mekanikerne fyller in med navn, antall timer brukt, datoen det ble gjort samt en kommentar angående ordren før de sender inn. De kan også krysse av på punktene om hva som skal endres. Etter det er blitt fylt ut, oppdateres sjekklister oversikten seg med den nye informasjonen. 
+## Serviceskjema 
+* Etter servicen er gjort fylles dette skjemaet ut.  
+## Administrator  
+* Dersom man er logget inn som Admin kan man nå administrator-siden. 
+* Her har man muligheten til å se oversikten over brukere og å registrere nye brukere. 
+* Oversikt over brukerne. Her kan man slette brukere, eller gjøre brukere til administrator.  
+* Registrering av ny bruker. Her fyller man ut epost og passord før man skaper den nye brukeren. 
+## Utlogging 
+* Når man er ferdig, kan man logge ut. 
